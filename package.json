@@ -1,0 +1,19 @@
+{
+  "name": "@vaporlogicgp/express-request-logger",
+  "version": "2.3.0",
+  "description": "Express middleware for structured request/response logging",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vaporlogic/express-request-logger.git"
+  },
+  "main": "index.js",
+  "keywords": [
+    "express",
+    "middleware",
+    "logging",
+    "request",
+    "structured"
+  ],
+  "author": "logging-utils-oss",
+  "license": "MIT"
+}
